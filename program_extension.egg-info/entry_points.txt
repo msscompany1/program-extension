@@ -1,0 +1,7 @@
+[cms.djangoapp]
+extended_course_info = extended_course_info.apps:ExtendedCourseInfoConfig
+
+[lms.djangoapp]
+custom_programs = custom_programs.apps:ProgramConfig
+extended_course_info = extended_course_info.apps:ExtendedCourseInfoConfig
+leaderboard = leaderboard.apps:LeaderboardConfig

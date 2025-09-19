@@ -1,0 +1,26 @@
+Metadata-Version: 2.1
+Name: program-extension
+Version: 0.0.1
+Summary: Django plugin to enhance advanced/extra features.
+Home-page: 
+Author: Root
+Author-email: root@example.com
+License: Proprietary
+Keywords: Django,Open edX,example
+Classifier: Development Status :: 3 - Alpha
+Classifier: Framework :: Django
+Classifier: Framework :: Django :: 2.2
+Classifier: Framework :: Django :: 3.0
+Classifier: Framework :: Django :: 3.1
+Classifier: Framework :: Django :: 3.2
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)
+Classifier: Natural Language :: English
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.5
+Classifier: Programming Language :: Python :: 3.8
+Requires-Dist: django-environ
+Requires-Dist: django-ckeditor==6.7.1
+Requires-Dist: reportlab
+Requires-Dist: django-autocomplete-light==3.11.0
+Requires-Dist: pdfminer==20191125
