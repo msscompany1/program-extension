@@ -1,0 +1,36 @@
+{% extends "main.html" %}
+{% load static %}
+
+{% block content %}
+<div class="program-container">
+    <div class="program-banner">
+        {% if program.banner %}
+            <img src="{{ program.banner.url }}" alt="{{ program.title }}" class="banner-img">
+        {% endif %}
+        <h2 class="program-title">{{ program.title }}</h2>
+        <p class="program-description">{{ program.short_description }}</p>
+    </div>
+
+    <div class="program-courses">
+        <h3>Courses in this Program</h3>
+        <div class="courses-grid">
+            {% for course in program.courses.all %}
+                <div class="course-card">
+                    <div class="course-image">
+                        {% if course.course_image_url %}
+                            <img src="{{ course.course_image_url }}" alt="{{ course.display_name }}">
+                        {% endif %}
+                    </div>
+                    <div class="course-body">
+                        <h4>{{ course.display_name }}</h4>
+                        <p>{{ course.short_description|default:"No description available." }}</p>
+                        <a href="/courses/{{ course.id }}/about/" class="btn btn-primary">View Course</a>
+                    </div>
+                </div>
+            {% empty %}
+                <p>No courses linked to this program yet.</p>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+{% endblock %}
